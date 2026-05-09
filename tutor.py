@@ -2,7 +2,7 @@ from openai import OpenAI
 
 client = OpenAI(
     base_url="https://api.groq.com/openai/v1",
-    api_key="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"
+    api_key="INSERT_KEY_HERE"
 )
 
 print("Python AI Tutor initialized. Type 'quit' to exit.")
